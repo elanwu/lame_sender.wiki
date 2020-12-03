@@ -8,3 +8,5 @@ Welcome to the lame_sender wiki!
 再点击 APP 上/下 按钮，即可控制电机 开/闭 运动。学码成功。   
 
    
+![git demo](https://github.com/elanwu/lame_sender/blob/master/demoT.gif)    
+    
